@@ -32,6 +32,15 @@ Solutions organized by primary topic folder.
 | — | 0 |
 
 
+## CSES
+
+Solutions from the CSES Problem Set, organized by section.
+
+**Solved: 0**
+
+| Section | Solved |
+| --- | --- |
+| — | 0 |
 
 
 ## CodeChef
@@ -45,6 +54,15 @@ Solutions organized by difficulty rating.
 | [400](./codechef/400) | 1 |
 
 
+## GeeksforGeeks
+
+Solutions organized by difficulty level.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
 
 
 _Last updated: 2026-12-03_
